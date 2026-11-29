@@ -32,6 +32,18 @@
             timeout-ms = <50>;
             layers = <0 1>;
         };
+
+        game_toggle_left {
+            bindings = <&tog GAME>;
+            key-positions = <38 39 40>;  // all three left thumbs
+            timeout-ms = <50>;
+        };
+
+        game_toggle_right {
+            bindings = <&tog GAME>;
+            key-positions = <41 42 43>;  // all three right thumbs
+            timeout-ms = <50>;
+        };
     };
 
     macros {
@@ -112,7 +124,7 @@
 
         adjust_layer {
             bindings = <
-&none  &bootloader  &tog GAME     &none         &none         &none         &none           &none         &none         &none         &none         &none         &bootloader  &none
+&none  &bootloader  &none         &none         &none         &none         &none           &none         &none         &none         &none         &none         &bootloader  &none
        &bt BT_CLR   &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &bt BT_SEL 4  &bt BT_SEL 3  &bt BT_SEL 2  &bt BT_SEL 1  &bt BT_SEL 0  &bt BT_CLR
        &soft_off    &kp KP_NUM    &none         &none         &none         &out OUT_TOG    &out OUT_TOG  &none         &none         &none         &none         &soft_off
                                                 &trans        &none         &trans          &trans        &none         &trans
@@ -121,7 +133,7 @@
 
         game_layer {
             // No hold-taps on the left: Space/Shift/Ctrl held with WASD must stay literal.
-            // Toggle on: Adjust + Q position. Off: top-left key.
+            // Toggle: all three thumbs on either side. Top-left key also turns it off.
 
             bindings = <
 &tog GAME  &trans     &trans  &trans  &trans    &trans     &trans       &trans  &trans  &trans  &trans  &trans  &trans  &trans
