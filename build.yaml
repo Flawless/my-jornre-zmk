@@ -18,9 +18,9 @@
 #
 ---
 include:
-  - board: nrfmicro/nrf52840
+  - board: nrfmicro/nrf52840/zmk
     shield: jorne_left
-  - board: nrfmicro/nrf52840
+  - board: nrfmicro/nrf52840/zmk
     shield: jorne_right
-  - board: nrfmicro/nrf52840
+  - board: nrfmicro/nrf52840/zmk
     shield: settings_reset
