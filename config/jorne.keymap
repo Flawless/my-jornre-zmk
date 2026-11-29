@@ -127,7 +127,7 @@
 &tog GAME  &trans     &trans  &trans  &trans    &trans     &trans       &trans  &trans  &trans  &trans  &trans  &trans  &trans
            &kp LCTRL  &trans  &trans  &trans    &trans     &trans       &trans  &trans  &trans  &trans  &trans  &trans
            &kp RSHFT  &trans  &trans  &trans    &trans     &trans       &trans  &trans  &trans  &trans  &trans  &trans
-                                      &mo GNUM  &kp SPACE  &kp RET      &trans  &trans  &trans
+                                      &mo GNUM  &kp SPACE  &trans       &trans  &trans  &trans
             >;
         };
 
