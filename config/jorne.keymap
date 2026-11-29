@@ -33,16 +33,10 @@
             layers = <0 1>;
         };
 
-        game_toggle_left {
+        game_toggle {
             bindings = <&tog GAME>;
-            key-positions = <38 39 40>;  // all three left thumbs
-            timeout-ms = <50>;
-        };
-
-        game_toggle_right {
-            bindings = <&tog GAME>;
-            key-positions = <41 42 43>;  // all three right thumbs
-            timeout-ms = <50>;
+            key-positions = <2 31 40>;  // Q + B + Enter thumb
+            timeout-ms = <80>;
         };
     };
 
@@ -132,8 +126,9 @@
         };
 
         game_layer {
+            display-name = "Game";
             // No hold-taps on the left: Space/Shift/Ctrl held with WASD must stay literal.
-            // Toggle: all three thumbs on either side. Top-left key also turns it off.
+            // Toggle: Q + B + Enter thumb. Top-left key also turns it off.
 
             bindings = <
 &tog GAME  &trans     &trans  &trans  &trans    &trans     &trans       &trans  &trans  &trans  &trans  &trans  &trans  &trans
@@ -144,6 +139,7 @@
         };
 
         game_num_layer {
+            display-name = "Hotbar";
             // Hotbar under the left hand.
 
             bindings = <
