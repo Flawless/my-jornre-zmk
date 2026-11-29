@@ -15,6 +15,8 @@
 #define LWR 2
 #define RSE 3
 #define ADJ 4
+#define GAME 5
+#define GNUM 6
 
 &lt { quick_tap_ms = <220>; };
 
@@ -110,10 +112,33 @@
 
         adjust_layer {
             bindings = <
-&none  &bootloader  &none         &none         &none         &none         &none           &none         &none         &none         &none         &none         &bootloader  &none
+&none  &bootloader  &tog GAME     &none         &none         &none         &none           &none         &none         &none         &none         &none         &bootloader  &none
        &bt BT_CLR   &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &bt BT_SEL 4  &bt BT_SEL 3  &bt BT_SEL 2  &bt BT_SEL 1  &bt BT_SEL 0  &bt BT_CLR
        &soft_off    &kp KP_NUM    &none         &none         &none         &out OUT_TOG    &out OUT_TOG  &none         &none         &none         &none         &soft_off
                                                 &trans        &none         &trans          &trans        &none         &trans
+            >;
+        };
+
+        game_layer {
+            // No hold-taps on the left: Space/Shift/Ctrl held with WASD must stay literal.
+            // Toggle on: Adjust + Q position. Off: top-left key.
+
+            bindings = <
+&tog GAME  &trans     &trans  &trans  &trans    &trans     &trans       &trans  &trans  &trans  &trans  &trans  &trans  &trans
+           &kp LCTRL  &trans  &trans  &trans    &trans     &trans       &trans  &trans  &trans  &trans  &trans  &trans
+           &kp RSHFT  &trans  &trans  &trans    &trans     &trans       &trans  &trans  &trans  &trans  &trans  &trans
+                                      &mo GNUM  &kp SPACE  &kp RET      &trans  &trans  &trans
+            >;
+        };
+
+        game_num_layer {
+            // Hotbar under the left hand.
+
+            bindings = <
+&trans  &trans  &kp N1  &kp N2  &kp N3  &kp N4  &kp N5    &trans  &trans  &trans  &trans  &trans  &trans  &trans
+        &trans  &kp N6  &kp N7  &kp N8  &kp N9  &kp N0    &trans  &trans  &trans  &trans  &trans  &trans
+        &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                                &trans  &trans  &trans    &trans  &trans  &trans
             >;
         };
     };
