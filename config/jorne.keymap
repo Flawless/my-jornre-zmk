@@ -128,13 +128,13 @@
         game_layer {
             display-name = "Game";
             // No hold-taps on the left: Space/Shift/Ctrl held with WASD must stay literal.
-            // Toggle: Q + B + Enter thumb. Top-left key also turns it off.
+            // Toggle: Q + B + Enter thumb. Hotbar on Grave; Cmd and Tab stay usable for Cmd+Tab.
 
             bindings = <
-&tog GAME  &trans     &trans  &trans  &trans    &trans     &trans       &trans  &trans  &trans  &trans  &trans  &trans  &trans
-           &kp LCTRL  &trans  &trans  &trans    &trans     &trans       &trans  &trans  &trans  &trans  &trans  &trans
-           &kp RSHFT  &trans  &trans  &trans    &trans     &trans       &trans  &trans  &trans  &trans  &trans  &trans
-                                      &mo GNUM  &kp SPACE  &trans       &trans  &trans  &trans
+&trans  &mo GNUM   &trans  &trans  &trans    &trans     &trans       &trans  &trans  &trans  &trans  &trans  &trans  &trans
+        &kp LCTRL  &trans  &trans  &trans    &trans     &trans       &trans  &trans  &trans  &trans  &trans  &trans
+        &kp RSHFT  &trans  &trans  &trans    &trans     &trans       &trans  &trans  &trans  &trans  &trans  &trans
+                                   &kp TAB   &kp SPACE  &trans       &trans  &trans  &trans
             >;
         };
 
