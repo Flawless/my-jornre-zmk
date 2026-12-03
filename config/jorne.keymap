@@ -36,7 +36,7 @@
         game_toggle {
             bindings = <&tog GAME>;
             key-positions = <2 31 40>;  // Q + B + Enter thumb
-            timeout-ms = <80>;
+            timeout-ms = <150>;
         };
     };
 
